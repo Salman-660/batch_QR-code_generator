@@ -1,0 +1,4 @@
+following modules need to be installed;
+-qrcode 
+-pytest 
+-Pillow
