@@ -35,4 +35,3 @@ let's say, employees.csv contains record of employees of some company, and on co
 
 when the preceeding command is executed, the user is prompted to provide colours, size , and folder name. The program stores all the qr code images in jpg format in the user specified folder, which is created if it doesn't exists.
 The image files are named "qr_'n'.jpg", where n starts from 0 and goes on upto the total number of qr codes.
-##### Corner case handling:
